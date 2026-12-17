@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10192c">
+<meta name="description" content="王薇的个人作品集，收录纪录片、影像、海报与新闻写作。">
+<title>vey｜王薇的个人作品集</title>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<main id="site">
+<section id="intro" class="intro" aria-label="夜晚草坡上的电脑">
+  <div class="night" aria-hidden="true"></div><canvas class="meadow" id="meadow" aria-hidden="true"></canvas>
+  <div id="loading-scene" class="loading-scene" hidden>
+    <div class="loading-landscape" aria-hidden="true"></div>
+    <canvas id="loading-flight" class="loading-flight" aria-hidden="true"></canvas>
+    <div class="loading-haze" aria-hidden="true"></div>
+    <h1 lang="en">Welcome to my world</h1>
+    <button id="skip-loading" class="skip-loading" type="button">跳过动画</button>
+  </div>
+  <div class="intro-brand">vey<span>.</span></div>
+  <div class="crt" id="crt">
+    <div class="bezel"><div class="glass">
+      <div class="screen-stars" aria-hidden="true"></div>
+      <a class="boot-button" id="boot" href="#/desktop">认识vey</a>
+      <div class="screen-edge" aria-hidden="true"></div>
+    </div></div>
+    <div class="hardware" aria-hidden="true"><span class="ports"></span><div class="drive"><i></i></div><span class="power"></span><span class="knob"></span></div>
+    <div class="vent" aria-hidden="true"></div>
+    <div class="crt-foot" aria-hidden="true"></div>
+  </div>
+  <nav class="intro-actions" aria-label="开场设置">
+    <button id="sound" type="button" aria-pressed="true">开机声：开</button>
+    <a href="#/desktop">跳过开场</a>
+    <a href="#/portfolio">直接看作品</a>
+  </nav>
+</section>
+<section id="desktop" class="desktop" hidden aria-label="vey 桌面">
+  <div class="desk-frame">
+    <div class="desk-screen">
+      <div class="desk-brand"><span>vey<span class="brand-dot">.</span></span><a href="#/" id="replay-intro">返回开场</a></div>
+      <div class="desktop-layout">
+        <nav class="launchers" aria-label="桌面应用">
+          <a href="#/about" data-app="about"><canvas width="20" height="20" aria-hidden="true"></canvas><span>About Me</span></a>
+          <a href="#/journey" data-app="journey"><canvas width="20" height="20" aria-hidden="true"></canvas><span>My Journey</span></a>
+          <a href="#/products" data-app="products"><canvas width="20" height="20" aria-hidden="true"></canvas><span>Product Design</span></a>
+          <a href="#/portfolio" data-app="portfolio"><canvas width="20" height="20" aria-hidden="true"></canvas><span>Portfolio</span></a>
+          <a href="#/motto" data-app="motto"><canvas width="20" height="20" aria-hidden="true"></canvas><span>My Motto</span></a>
+        </nav>
+        <div id="desk-idle" class="desk-idle">
+          <span class="desk-logo" aria-hidden="true">vey<span>.</span></span>
+          <h1 id="desk-heading" tabindex="-1">王薇的个人桌面</h1>
+          <p>影像创作与内容策划</p>
+        </div>
+        <div id="window-host"></div>
+      </div>
+      <footer class="taskbar"><a href="#/desktop" class="system-button" aria-label="vey，返回桌面">▦ vey</a><span id="task-name">Desktop</span><span class="task-clock"><i aria-hidden="true"></i><time id="clock"></time></span></footer>
+    </div>
+  </div>
+</section>
+</main>
+<dialog id="media-dialog" class="media-dialog" aria-labelledby="media-title">
+  <header class="titlebar"><h2 id="media-title"></h2><button class="close" type="button" aria-label="关闭预览">×</button></header>
+  <div id="media-body"></div>
+</dialog>
+</body>
+</html>
